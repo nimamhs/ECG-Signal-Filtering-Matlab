@@ -1,0 +1,25 @@
+ECG FILTER PERFORMANCE EVALUATION
+====================================
+
+Sampling Frequency: 500.0 Hz
+
+Time-Domain Statistics:
+Raw RMS: 0.131559 mV
+Butterworth RMS: 0.113429 mV
+Notch RMS: 0.131057 mV
+
+Correlation with Raw ECG:
+Butterworth: 0.9273
+Notch: 0.9973
+
+Peak PSD in 48-52 Hz:
+Raw: -34.304 dB/Hz
+Butterworth: -45.633 dB/Hz
+Notch: -49.186 dB/Hz
+
+Peak PSD Reduction:
+Butterworth: 11.329 dB
+Notch: 14.881 dB
+
+Note: These measurements are descriptive.
+They do not establish clinical performance or SNR improvement.

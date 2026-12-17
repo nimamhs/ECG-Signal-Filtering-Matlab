@@ -1,0 +1,26 @@
+ECG SIGNAL LOADING REPORT
+==========================
+
+Dataset: PhysioNet ECG-ID
+Record: Person_01 / rec_1
+Channel: ECG I (Raw)
+
+Sampling Frequency: 500 Hz
+Number of Samples: 10000
+Duration: 20.00 seconds
+
+Signal Statistics:
+Minimum: -0.3300 mV
+Maximum: 0.8900 mV
+Mean: -0.0240 mV
+
+Data Validation:
+First Sample: -17
+Checksum: 17532
+Validation: Successful
+
+
+POWER-LINE INTERFERENCE ANALYSIS
+================================
+Peak Frequency: 50.293 Hz
+Peak PSD: -34.304 dB/Hz

@@ -21,6 +21,17 @@ Dataset source: https://physionet.org/content/ecgiddb/1.0.0/
 
 The dataset is not included in this repository. See [data/README.md](data/README.md) for download and setup instructions.
 
+### Dataset Details
+
+- Database: ECG-ID Database
+- Source: PhysioNet
+- Recording: Person_01 / rec_1
+- Sampling frequency: 500 Hz
+- Number of channels: 2
+- Samples per channel: 10,000
+- Recording duration: 20 seconds
+- Selected signal: First ECG channel (ECG I)
+
 ## Filtering Methods
 
 ### 1. Butterworth Bandpass Filter

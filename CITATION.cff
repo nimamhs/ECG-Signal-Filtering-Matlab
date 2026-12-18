@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as follows:"
+title: "ECG Signal Filtering and Analysis"
+authors:
+  - family-names: "Mohseni Azad"
+    given-names: "Nima"
+version: 1.0.0
+date-released: 2026-12-18
+repository-code: "https://github.com/nimamhs/ECG-Signal-Filtering-Matlab"
+license: MIT

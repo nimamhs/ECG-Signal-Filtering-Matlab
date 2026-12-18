@@ -80,6 +80,16 @@ The measured PSD peak reductions in the 48–52 Hz frequency band were:
 
 These values describe the reduction of the measured PSD peak in the selected frequency band. They do not establish clinical signal quality or SNR improvement.
 
+### Results Interpretation
+
+The Butterworth bandpass filter reduced the measured PSD peak in the 48–52 Hz frequency band by 11.329 dB.
+
+The 50 Hz IIR Notch filter achieved a peak reduction of 14.881 dB in the same frequency band.
+
+Although the Notch filter provided greater attenuation around the power-line interference frequency, the Butterworth filter also reduced unwanted frequency components across its designed stopbands.
+
+These results demonstrate the different characteristics of the two filtering approaches. However, they should not be interpreted as a direct measure of clinical ECG quality.
+
 ## Limitations
 
 - The current analysis is based on a single ECG recording (Person_01, Record 1) from the ECG-ID Database.

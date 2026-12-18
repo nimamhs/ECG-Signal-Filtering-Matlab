@@ -69,6 +69,14 @@ The measured PSD peak reductions in the 48–52 Hz frequency band were:
 
 These values describe the reduction of the measured PSD peak in the selected frequency band. They do not establish clinical signal quality or SNR improvement.
 
+## Limitations
+
+- The current analysis is based on a single ECG recording (Person_01, Record 1) from the ECG-ID Database.
+- The evaluation focuses on signal characteristics and Power Spectral Density (PSD), rather than clinical diagnostic performance.
+- A clean reference ECG signal is not available; therefore, SNR improvement and clinical signal quality cannot be directly assessed.
+- The filtering performance may vary across different ECG recordings and noise conditions.
+- The Notch filter is designed for 50 Hz power-line interference. Its effectiveness may differ in environments with 60 Hz interference.
+
 ## Tools and Technologies
 
 - MATLAB
